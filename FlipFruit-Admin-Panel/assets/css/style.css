@@ -1,0 +1,22 @@
+/* Simple, clean styles */
+body { font-family: Arial, Helvetica, sans-serif; background:#f7f8fb; color:#222; margin:0; padding:0; }
+.header-inner { display:flex; align-items:center; justify-content:space-between; padding:12px 18px; background:#fff; border-bottom:1px solid #e6e6e6; }
+.brand { display:flex; align-items:center; gap:10px; }
+.brand img { height:50px; }
+.brand-text h1 { margin:0; font-size:18px; }
+.brand-text small { color:#666; }
+.header-actions a { color:#333; margin-left:10px; text-decoration:none; }
+.container { padding:20px; max-width:1100px; margin:0 auto; }
+.card { background:#fff; padding:16px; border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,0.03); margin-bottom:16px; }
+.login-box { width:320px; margin:80px auto; background:#fff; padding:20px; border-radius:8px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); }
+.login-box input { width:100%; padding:10px; margin:8px 0; border-radius:6px; border:1px solid #ddd; }
+.login-box button { width:100%; padding:10px; background:#007bff; color:#fff; border:none; border-radius:6px; cursor:pointer; }
+.error { color:#b00020; background:#fff0f0; padding:8px; border-radius:6px; }
+.table { width:100%; border-collapse:collapse; margin-top:12px; }
+.table th, .table td { border:1px solid #e6e6e6; padding:8px; vertical-align:middle; }
+.table img { max-height:40px; }
+.btn { display:inline-block; padding:6px 10px; background:#007bff; color:#fff; text-decoration:none; border-radius:5px; }
+.btn.danger { background:#d9534f; }
+.small { color:#666; font-size:13px; }
+.wrap { padding:20px; }
+.footer { text-align:center; padding:12px; color:#666; font-size:13px; background:#fff; border-top:1px solid #eee; margin-top:20px; }
